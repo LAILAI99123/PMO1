@@ -1,0 +1,12 @@
+{
+  "record_type": "Milestone Register",
+  "version": "1.0",
+  "full_view_rule": "FULL means all fields in this schema must be mapped and displayed.",
+  "fields": [
+    "milestone_id", "milestone_name", "milestone_type", "wbs_id", "wbs_area", "control_group_id", "control_group_name", "status", "health_rag", "readiness_status", "closure_status", "target_due", "milestone_owner", "pmo_owner", "accountable_owner", "client_business_side", "supporting_teams", "milestone_purpose", "current_registered_position", "latest_team_input_pending_pmo_update", "related_acts", "related_risk", "block_classification", "block_owner_blocking_party", "impact_classification", "impact_description", "closure_criteria_status", "closure_meaning_required", "closure_meaning_status", "closure_meaning", "worknote", "last_update_time", "updated_by"
+  ],
+  "mandatory_fields": ["milestone_id", "milestone_name", "status", "health_rag", "readiness_status", "closure_status", "target_due", "control_group_id", "block_classification", "impact_classification"],
+  "readiness_rule": "Milestone readiness fields must always be preserved.",
+  "closed_item_rules": ["If closure_status is Closed or status contains Closed, closure_meaning_required must be YES and closure_meaning must be completed."],
+  "na_visibility_rule": "N/A must be shown, not hidden."
+}

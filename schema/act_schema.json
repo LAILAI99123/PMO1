@@ -1,0 +1,11 @@
+{
+  "record_type": "ACT Register",
+  "version": "1.0",
+  "full_view_rule": "FULL means all fields in this schema must be mapped and displayed.",
+  "fields": [
+    "act_id", "parent_child", "parent_act_id", "child_act_id", "action_task", "task_description", "wbs_id", "wbs_area", "workstream", "related_area", "owner", "accountable_owner", "support_team", "handling_side", "business_owner", "priority", "criticality", "status", "health_rag", "progress_pct", "start_raised_date", "due", "due_date_type", "overdue", "completion_date_time", "last_update_time", "updated_by", "review_status", "task_purpose", "purpose_reason", "control_group_id", "control_group_name", "control_group_role", "secondary_control_group_linkage", "block_classification", "block_owner_blocking_party", "impact_classification", "impact_description", "related_milestone", "milestone_impact", "related_risk", "risk_impact", "related_dependency", "dependency_status", "related_document_file_name", "reference_document_name", "evidence_reference", "closure_criteria_status", "closure_meaning_required", "closure_meaning_status", "closure_meaning", "worknote", "worknote_update_time", "worknote_updated_by", "pmo_current_position", "na_handling", "attribute_completeness", "full_view_qa_status"
+  ],
+  "mandatory_fields": ["act_id", "action_task", "owner", "status", "health_rag", "task_purpose", "control_group_id", "control_group_name", "control_group_role", "block_classification", "block_owner_blocking_party", "impact_classification", "impact_description"],
+  "closed_item_rules": ["If status contains Closed, closure_meaning_required must be YES and closure_meaning must not be blank or N/A unless closure is not applicable by approved exception."],
+  "na_visibility_rule": "N/A must be shown, not hidden."
+}

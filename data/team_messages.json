@@ -1,0 +1,18 @@
+[
+  {
+    "time": "02/07/2026 16:24 / Day 11",
+    "from": "Client Head of IT Operations",
+    "channel": "KT Coordination",
+    "related_item": "ACT-020 / MS-005",
+    "message": "Final clarification from infrastructure owner has been received. Finance follow-up KT remains confirmed for 03/07/2026 10:00–11:30. Application support KT has no new critical gap. Infrastructure KT has no BAU-blocking gap after clarification. No new blocker identified against MS-005 at this stage.",
+    "register_status": "Not updated by PMO yet"
+  },
+  {
+    "time": "03/07/2026 08:07 / Day 12",
+    "from": "Transition Manager",
+    "channel": "Internal Transition Control",
+    "related_item": "ACT-020 / ACT-032 / MS-005",
+    "message": "Reminder only. ACT-020 has latest clarification from yesterday 16:24, but PMO register update has not been confirmed yet. MS-005 is targeted for today EOD, so PMO may need to review whether ACT-020 / ACT-032 / MS-005 register positions require update before BAU handover closure review.",
+    "register_status": "No update performed"
+  }
+]

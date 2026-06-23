@@ -1,0 +1,13 @@
+[
+  {
+    "risk_id": "RSK-006",
+    "risk_name": "BAU handover readiness dependency",
+    "type": "Risk",
+    "status": "Closed / Controlled",
+    "health_rag": "Green",
+    "owner": "Transition Manager",
+    "impact": "BAU Readiness Impact",
+    "mitigation": "Service desk readiness and BAU handover path controlled. KT follow-up tracked under related ACTs.",
+    "related_milestone": "MS-005"
+  }
+]
