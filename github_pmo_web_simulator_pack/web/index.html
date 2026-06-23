@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PMO GitHub Web Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">PMO</div>
+        <div>
+          <h1>Web Simulator</h1>
+          <p>GitHub JSON live register</p>
+        </div>
+      </div>
+      <nav>
+        <button class="nav active" data-view="dashboard">Dashboard</button>
+        <button class="nav" data-view="acts">ACT Register</button>
+        <button class="nav" data-view="milestones">Milestones</button>
+        <button class="nav" data-view="messages">Team Inbox</button>
+        <button class="nav" data-view="qa">QA Center</button>
+        <button class="nav" data-view="settings">GitHub Sync</button>
+      </nav>
+      <div class="side-note">
+        <b>Update rule</b><br />
+        Nothing changes until you press <b>Commit Update</b>.
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div>
+          <h2 id="pageTitle">Dashboard</h2>
+          <p id="pageSubtitle">Read / update PMO register data stored in GitHub JSON files.</p>
+        </div>
+        <div class="sync-pill" id="syncState">Local preview</div>
+      </header>
+
+      <section id="dashboard" class="view active"></section>
+      <section id="acts" class="view"></section>
+      <section id="milestones" class="view"></section>
+      <section id="messages" class="view"></section>
+      <section id="qa" class="view"></section>
+      <section id="settings" class="view"></section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

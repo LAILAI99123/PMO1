@@ -1,0 +1,33 @@
+{
+  "schema_name": "Generic PMO Control Workbook Schema",
+  "version": "1.0",
+  "schema_export_rule": "Schema export must be full workbook-level and 100% complete. No sheet, attribute, dropdown, mapping, or readiness field may be omitted.",
+  "schema_change_rule": "Any schema change requires explicit password confirmation from the owner before implementation.",
+  "sheets": [
+    "Dashboard",
+    "ACT Register",
+    "Milestone Register",
+    "RAID Register",
+    "WBS Register",
+    "Document Control",
+    "Communication Log",
+    "Worknote Audit",
+    "Control Groups",
+    "Dropdown Lists",
+    "Field Dictionary",
+    "Export Mapping QA"
+  ],
+  "qa_required": [
+    "ACT Register Schema QA",
+    "Milestone Register Schema QA",
+    "RAID Schema QA",
+    "WBS Schema QA",
+    "Document Control Schema QA",
+    "Communication Log Schema QA",
+    "Worknote Audit Schema QA",
+    "Dropdown Lists QA",
+    "Field Dictionary QA",
+    "Export Mapping QA",
+    "Project Sanitization QA"
+  ]
+}
