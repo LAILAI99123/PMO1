@@ -1,10 +1,80 @@
 {
-  "health_rag": ["N/A", "Green", "Amber", "Red"],
-  "task_purpose": ["N/A", "Deliverable", "Planning / Scheduling", "Control Evidence", "Classification", "Dependency Tracking", "Risk Mitigation", "Execution Follow-up", "Milestone Closure Support", "Governance / Approval", "Readiness Validation"],
-  "control_group_role": ["N/A", "Primary Control ACT", "Supporting ACT", "Conditional Impact ACT", "Evidence ACT", "Closure Support ACT", "Dependency ACT"],
-  "block_classification": ["N/A", "Not Blocked", "Internal Dependency", "Client Dependency", "Former Vendor Dependency", "Security / Approval Dependency", "Access Dependency", "Business Owner Dependency", "Contract / Scope Dependency", "Technical Dependency", "Milestone Dependency"],
-  "impact_classification": ["N/A", "No Impact", "Schedule Impact", "Milestone Impact", "BAU Readiness Impact", "Security / Compliance Impact", "Scope / Commercial Impact", "Resource Impact", "Service / SLA Impact", "Risk Impact"],
-  "yes_no_na": ["N/A", "YES", "NO"],
-  "status_common": ["N/A", "Open", "Active", "In Progress", "Pending", "Ready", "Ready / Formal Closure Pending", "Closed", "Closed / Controlled", "Cancelled", "On Hold"],
-  "priority": ["N/A", "Low", "Medium", "High", "Critical"]
+  "health_rag": [
+    "N/A",
+    "Green",
+    "Amber",
+    "Red"
+  ],
+  "task_purpose": [
+    "N/A",
+    "Deliverable",
+    "Planning / Scheduling",
+    "Control Evidence",
+    "Classification",
+    "Dependency Tracking",
+    "Risk Mitigation",
+    "Execution Follow-up",
+    "Milestone Closure Support",
+    "Governance / Approval",
+    "Readiness Validation"
+  ],
+  "control_group_role": [
+    "N/A",
+    "Primary Control ACT",
+    "Supporting ACT",
+    "Conditional Impact ACT",
+    "Evidence ACT",
+    "Closure Support ACT",
+    "Dependency ACT"
+  ],
+  "block_classification": [
+    "N/A",
+    "Not Blocked",
+    "Internal Dependency",
+    "Client Dependency",
+    "Former Vendor Dependency",
+    "Security / Approval Dependency",
+    "Access Dependency",
+    "Business Owner Dependency",
+    "Contract / Scope Dependency",
+    "Technical Dependency",
+    "Milestone Dependency"
+  ],
+  "impact_classification": [
+    "N/A",
+    "No Impact",
+    "Schedule Impact",
+    "Milestone Impact",
+    "BAU Readiness Impact",
+    "Security / Compliance Impact",
+    "Scope / Commercial Impact",
+    "Resource Impact",
+    "Service / SLA Impact",
+    "Risk Impact"
+  ],
+  "yes_no_na": [
+    "N/A",
+    "YES",
+    "NO"
+  ],
+  "status_common": [
+    "N/A",
+    "Open",
+    "Active",
+    "In Progress",
+    "Pending",
+    "Ready",
+    "Ready / Formal Closure Pending",
+    "Closed",
+    "Closed / Controlled",
+    "Cancelled",
+    "On Hold"
+  ],
+  "priority": [
+    "N/A",
+    "Low",
+    "Medium",
+    "High",
+    "Critical"
+  ]
 }

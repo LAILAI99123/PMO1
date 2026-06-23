@@ -1,13 +1,57 @@
 [
   {
+    "risk_id": "RSK-001",
+    "risk_name": "Inventory baseline may not match final contracted scope",
+    "type": "Risk",
+    "status": "Active / Watch",
+    "health_rag": "Amber",
+    "owner": "LAC Transition Manager - Marcus Lee",
+    "impact": "Scope / Commercial Impact",
+    "mitigation": "Contract Manager and Transition Manager maintain contract-vs-inventory comparison and route scope concerns through change control.",
+    "related_milestone": "MS-001"
+  },
+  {
+    "risk_id": "RSK-003",
+    "risk_name": "Application validation remains dependent on MNTP confirmation",
+    "type": "Risk",
+    "status": "Closed / Reduced",
+    "health_rag": "Green",
+    "owner": "LAC Application Lead - Rachel Lim",
+    "impact": "Milestone Impact",
+    "mitigation": "Application comparison, criticality classification, and mapping completed to support MS-004.",
+    "related_milestone": "MS-004"
+  },
+  {
+    "risk_id": "RSK-004",
+    "risk_name": "Final access control rule dependency",
+    "type": "Risk",
+    "status": "Reduced / Controlled",
+    "health_rag": "Green",
+    "owner": "LAC Security Lead - Prakash Menon",
+    "impact": "Security / Compliance Impact",
+    "mitigation": "ACT-013 and ACT-019 closed; access process/tracker aligned.",
+    "related_milestone": "MS-002"
+  },
+  {
+    "risk_id": "RSK-005",
+    "risk_name": "Security Assessment Approval Dependency",
+    "type": "Risk",
+    "status": "Reduced / Controlled",
+    "health_rag": "Green",
+    "owner": "LAC Security Lead - Prakash Menon",
+    "impact": "Security / Compliance Impact",
+    "mitigation": "ACT-021/028/033 closed; SRB conditional approval recorded.",
+    "related_milestone": "MS-003"
+  },
+  {
     "risk_id": "RSK-006",
     "risk_name": "BAU handover readiness dependency",
     "type": "Risk",
     "status": "Closed / Controlled",
     "health_rag": "Green",
-    "owner": "Transition Manager",
+    "owner": "LAC Transition Manager - Marcus Lee",
     "impact": "BAU Readiness Impact",
-    "mitigation": "Service desk readiness and BAU handover path controlled. KT follow-up tracked under related ACTs.",
+    "mitigation": "Service desk readiness and BAU handover path controlled. KT follow-up tracked under ACT-020/024/032.",
     "related_milestone": "MS-005"
   }
 ]

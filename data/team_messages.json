@@ -1,18 +1,42 @@
 [
   {
+    "time": "02/07/2026 13:46 / Day 11",
+    "from": "MNTP Head of IT Operations - Serena Goh",
+    "channel": "MNTP-LAC-KT-Coordination",
+    "related_item": "ACT-020",
+    "message": "Finance follow-up KT timing proposed for 03/07/2026 10:00–11:30. Remaining detailed KT topics expected by 16:00. MNTP does not see a new blocker against BAU readiness at this stage.",
+    "register_status": "PMO later recorded partial update at 16:00"
+  },
+  {
+    "time": "02/07/2026 15:52 / Day 11",
+    "from": "MNTP Head of IT Operations - Serena Goh",
+    "channel": "MNTP-LAC-KT-Coordination",
+    "related_item": "ACT-020",
+    "message": "First pass of remaining detailed KT topic gap check completed. Application support KT has no new critical gap. Infrastructure support KT has two minor clarification items still being checked. MNTP does not see these as BAU readiness blockers.",
+    "register_status": "PMO recorded 16:00 worknote/status update"
+  },
+  {
     "time": "02/07/2026 16:24 / Day 11",
-    "from": "Client Head of IT Operations",
-    "channel": "KT Coordination",
+    "from": "MNTP Head of IT Operations - Serena Goh",
+    "channel": "MNTP-LAC-KT-Coordination",
     "related_item": "ACT-020 / MS-005",
     "message": "Final clarification from infrastructure owner has been received. Finance follow-up KT remains confirmed for 03/07/2026 10:00–11:30. Application support KT has no new critical gap. Infrastructure KT has no BAU-blocking gap after clarification. No new blocker identified against MS-005 at this stage.",
     "register_status": "Not updated by PMO yet"
   },
   {
+    "time": "02/07/2026 16:26 / Day 11",
+    "from": "LAC Transition Manager - Marcus Lee",
+    "channel": "LAC-Internal-Transition-Control",
+    "related_item": "ACT-020 / MS-005",
+    "message": "MNTP final clarification is now received. ACT-020 and MS-005 position may need PMO review, but I will leave register update to PMO.",
+    "register_status": "No update performed"
+  },
+  {
     "time": "03/07/2026 08:07 / Day 12",
-    "from": "Transition Manager",
-    "channel": "Internal Transition Control",
+    "from": "LAC Transition Manager - Marcus Lee",
+    "channel": "LAC-Internal-Transition-Control",
     "related_item": "ACT-020 / ACT-032 / MS-005",
-    "message": "Reminder only. ACT-020 has latest clarification from yesterday 16:24, but PMO register update has not been confirmed yet. MS-005 is targeted for today EOD, so PMO may need to review whether ACT-020 / ACT-032 / MS-005 register positions require update before BAU handover closure review.",
+    "message": "Reminder only. ACT-020 has latest MNTP clarification from yesterday 16:24, but PMO register update has not been confirmed yet. MS-005 is targeted for today EOD, so PMO may need to review whether ACT-020 / ACT-032 / MS-005 register positions require update before BAU handover closure review.",
     "register_status": "No update performed"
   }
 ]

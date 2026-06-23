@@ -1,0 +1,8 @@
+{
+  "project_name": "Transition MNTP",
+  "vendor": "LAC",
+  "client": "MNTP",
+  "current_time": "03/07/2026 08:00 / Day 12",
+  "data_source_rule": "GitHub JSON live register is intended source of truth for web simulator. ChatGPT conversation state is not automatically synchronized unless data JSON is updated/pushed.",
+  "manual_update_rule": "Team inputs stay pending until PMO manually updates register. No automatic ACT/milestone/risk/worknote update."
+}
